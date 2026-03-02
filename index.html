@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Super Indo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    .navbar {
+      backdrop-filter: blur(10px);
+    }
+    .nav-link {
+      font-weight: 500;
+    }
+    .nav-link:hover {
+      color: #d71920 !important;
+    }
+
+    .hero {
+      min-height: 100vh;
+      background:
+        linear-gradient(rgba(215,25,32,.85), rgba(179,19,24,.85)),
+        url("img/Superindo.jpg") center/cover no-repeat;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+    .hero h1 {
+      font-weight: 700;
+      font-size: 3rem;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+    .section-title {
+      font-weight: 700;
+      margin-bottom: 50px;
+      text-align: center;
+      position: relative;
+    }
+    .section-title::after {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background: #d71920;
+      display: block;
+      margin: 10px auto 0;
+      border-radius: 10px;
+    }
+
+    .card {
+      border: none;
+      border-radius: 20px;
+      transition: .4s;
+      overflow: hidden;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0,0,0,.15);
+    }
+
+    .fade-up {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: 1s;
+    }
+    .fade-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    footer {
+      background: #111;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#home">
+      <img src="img/logo1.png" width="35"> SUPER INDO
+    </a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#profile">Profil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+        <li class="nav-item"><a class="nav-link" href="#berita">Berita</a></li>
+        <li class="nav-item"><a class="nav-link" href="#mitra">Mitra</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="container">
+    <h1 class="fade-up">Belanja Hemat & Terpercaya</h1>
+    <p class="mt-3 fade-up">
+      Produk segar, berkualitas, dan harga terjangkau untuk keluarga Indonesia.
+    </p>
+    <div class="mt-4 fade-up">
+      <a href="#produk" class="btn btn-light btn-lg me-2">Lihat Produk</a>
+      <a href="#mitra" class="btn btn-outline-light btn-lg">Jadi Mitra</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROFIL (PERUSAHAAN + DEVELOPER) -->
+<section id="profile">
+  <div class="container">
+    <h2 class="section-title fade-up">Profil</h2>
+
+    <div class="card p-4 fade-up">
+      <h4 class="fw-bold text-danger">Profil Perusahaan</h4>
+      <p>
+        Super Indo adalah jaringan supermarket di Indonesia yang berkomitmen
+        menyediakan produk segar dan kebutuhan harian dengan kualitas terbaik,
+        serta mendukung UMKM lokal.
+      </p>
+      <ul>
+        <li>Produk segar setiap hari</li>
+        <li>Mendukung UMKM lokal</li>
+        <li>Pelayanan ramah dan profesional</li>
+      </ul>
+
+      <hr>
+
+      <div class="row align-items-center">
+        <div class="col-md-4 text-center">
+          <img src="img/gam.jpg" class="rounded-circle shadow"
+               style="width:160px;height:160px;object-fit:cover;">
+        </div>
+        <div class="col-md-8">
+          <h5 class="fw-bold">Syahrul Wijaya</h5>
+          <p class="text-muted">Frontend Developer</p>
+          <table class="table table-borderless">
+            <tr><td width="150"><strong>Jurusan</strong></td><td>: Rekayasa Perangkat Lunak</td></tr>
+            <tr><td><strong>Sekolah</strong></td><td>: SMK Muhammadiyah 1 Yogyakarta</td></tr>
+            <tr><td><strong>Kelas</strong></td><td>: XII RPL</td></tr>
+            <tr><td><strong>Keahlian</strong></td><td>: HTML, CSS, Bootstrap, JavaScript</td></tr>
+          </table>
+          <p>
+            Website ini dibuat sebagai media pembelajaran dan pengembangan
+            kemampuan dalam membangun website yang modern dan responsif.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUK -->
+<section id="produk" class="bg-light">
+  <div class="container">
+    <h2 class="section-title fade-up">Produk Unggulan</h2>
+    <div class="row g-4">
+      <div class="col-md-4 fade-up">
+        <div class="card">
+          <img src="img/buah segar.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h5>Buah & Sayur</h5>
+            <p>Segar langsung dari petani.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-up">
+        <div class="card">
+          <img src="img/sembako.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h5>Sembako</h5>
+            <p>Lengkap & berkualitas.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-up">
+        <div class="card">
+          <img src="img/images.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h5>Produk UMKM</h5>
+            <p>Dukungan produk lokal.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BERITA -->
+<section id="berita">
+  <div class="container">
+    <h2 class="section-title fade-up">Berita & Promo</h2>
+    <div class="row g-4">
+      <div class="col-md-4 fade-up">
+        <div class="card h-100">
+          <img src="img/promo.webp" class="card-img-top">
+          <div class="card-body">
+            <small class="text-muted">20 Februari 2026</small>
+            <h5 class="mt-2">Promo Hemat Akhir Pekan</h5>
+            <p>Nikmati berbagai promo menarik kebutuhan harian.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-up">
+        <div class="card h-100">
+          <img src="img/promo2.jpg" class="card-img-top">
+          <div class="card-body">
+            <small class="text-muted">11 Februari 2026</small>
+            <h5 class="mt-2">Buka di Jepara</h5>
+            <p>Super Indo memberi ruang khusus UMKM lokal.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-up">
+        <div class="card h-100">
+          <img src="img/promo3.jpg" class="card-img-top">
+          <div class="card-body">
+            <small class="text-muted">30 Oktober 2024</small>
+            <h5 class="mt-2">Sertifikat Halal</h5>
+            <p>Super Indo berhasil meraih sertifikat halal.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MITRA -->
+<section id="mitra" class="bg-light">
+  <div class="container text-center">
+    <h2 class="section-title fade-up">Mitra Usaha</h2>
+    <p class="fade-up">Kami membuka peluang kerja sama bagi UMKM dan supplier lokal.</p>
+    <a href="#" class="btn btn-danger btn-lg px-5 fade-up">Daftar Mitra</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-white text-center py-4">
+  <p class="mb-0">
+    Syahrul Wijaya XII RPL © 2026 <br>
+    Rekayasa Perangkat Lunak <br>
+    <a href="https://smkmuh1-yog.sch.id/" class="text-white">
+      SMK Muhammadiyah 1 Yogyakarta
+    </a>
+  </p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const fadeUp = document.querySelectorAll('.fade-up');
+  window.addEventListener('scroll', () => {
+    fadeUp.forEach(el => {
+      if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+        el.classList.add('show');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
